@@ -4,5 +4,6 @@ Project-level documentation for the Chess project's Product Engineer workflow, a
 
 ## Pages
 
-- [[Product-Engineer]] — Product Engineer agent workflow and configuration
-- [[Workflow-Design]] — How the single-agent workflow works
+- [[Product-Engineer]] — Product Engineer agent: role, responsibilities, session model, data sources, and rules
+- [[Workflow-Design]] — Full workflow lifecycle: intake, planning, implementation, testing, shipping, documentation, and cleanup
+- [[Permissions]] — Agent permission configuration: allow/deny rules, syntax, and design rationale
