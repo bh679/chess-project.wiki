@@ -4,7 +4,7 @@
 
 Weekly updates on the [Chess project](https://brennan.games/chess/), auto-generated every Monday by the blogging agent.
 
-## [User Accounts Are Live: Glicko-2, Friends, and Game History](/bh679/chess-project/wiki/Blog:-User-Accounts-Are-Live)
+## [User Accounts Are Live](/bh679/chess-project/wiki/Blog:-User-Accounts-Are-Live)
 2026-02-23 — Chess
 The project shipped its most-requested feature: user accounts with JWT auth, Glicko-2 ratings, a friends system, and game history across both repos.
 
