@@ -1,4 +1,4 @@
-[[Home]] · [[Development-Blog]] · Blog: 2026-02-22
+[[Home]] · [[Development-Blog]] · From Zero to Live Multiplayer in a Week
 
 # From Zero to Live Multiplayer in a Week
 

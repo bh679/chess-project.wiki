@@ -1,4 +1,4 @@
-[[Home]] · [[Development-Blog]] · Blog: 2026-02-23
+[[Home]] · [[Development-Blog]] · User Accounts Are Live
 
 # User Accounts Are Live: Glicko-2, Friends, and Game History
 
