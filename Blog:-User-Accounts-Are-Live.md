@@ -26,11 +26,16 @@ Send, accept, and manage friend requests. Your profile page shows your games, ra
 - [[Feature:-Game-History|Game History]] — `/my-games` and batch claim endpoints
 - Games are linked to users at creation time via `optionalAuth`
 
-## Auto-Deploy and Blog Pipeline Tuning
+## Blogging Agent Migrated to Wiki Publishing
 
-![Auto-deploy flow](https://brennan.games/chess/images/auto-deploy.png)
+![Blog wiki page](https://brennan.games/chess/images/blog-wiki.png)
 
-The auto-deploy system was finalised — agents trigger production deployments automatically after pushing to main. The [[Feature:-Blogging-Agent|Blogging Agent]] workflow got Claude Code v2.1.18 pinning, OAuth token fixes, and `max-turns` bumped to 25.
+The [[Feature:-Blogging-Agent|Blogging Agent]] moved from publishing markdown files in repos to GitHub wiki pages. Blog posts now live at `Blog:-<Title>.md` in the wiki, with writing guidelines and index templates extracted into separate files. Both the chess blog and the all-projects blog got the upgrade.
+
+- Wiki-based publishing with title-based page naming
+- Claude Code v2.1.18 pinning to avoid AJV SDK crashes
+- OAuth token flow and `max-turns` bumped to 25
+- Auto-deploy system finalised — agents push to production after merging
 
 ## User Accounts Done — Roadmap Agent Holds Top Score
 
