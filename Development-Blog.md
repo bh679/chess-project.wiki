@@ -4,11 +4,11 @@
 
 Weekly updates on the [Chess project](https://brennan.games/chess/), auto-generated every Monday by the blogging agent.
 
-## [[Blog:-User-Accounts-Are-Live|User Accounts Are Live: Glicko-2, Friends, and Game History]]
+## [User Accounts Are Live: Glicko-2, Friends, and Game History](Blog%3A-User-Accounts-Are-Live)
 2026-02-23 — Chess
 The project shipped its most-requested feature: user accounts with JWT auth, Glicko-2 ratings, a friends system, and game history across both repos.
 
-## [[Blog:-From-Zero-to-Live-Multiplayer-in-a-Week|From Zero to Live Multiplayer in a Week]]
+## [From Zero to Live Multiplayer in a Week](Blog%3A-From-Zero-to-Live-Multiplayer-in-a-Week)
 2026-02-22 — Chess
 20+ merged PRs in the opening week: live WebSocket multiplayer, full game analysis, Stockfish engine selection, a frontend redesign, and an automated dev pipeline.
 
