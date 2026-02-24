@@ -14,23 +14,23 @@ One day after the opening-week mega-update, the project shipped its most-request
 
 A full Glicko-2 implementation per the official paper, including rating deviation, volatility, and the Illinois convergence algorithm. Time controls are classified into bullet/blitz/rapid/classical using the FIDE formula. Provisional ratings apply for the first 15 games, with a 100 rating floor.
 
-- [[Feature:-User-Accounts|User Accounts]] — JWT auth with bcrypt password hashing
-- [[Feature:-Ratings|Ratings]] — Glicko-2 engine with time control classification
+- [User Accounts](/bh679/chess-project/wiki/Feature:-User-Accounts) — JWT auth with bcrypt password hashing
+- [Ratings](/bh679/chess-project/wiki/Feature:-Ratings) — Glicko-2 engine with time control classification
 - New database tables: `users`, `ratings`, `rating_history`, `friendships`, `user_settings`
 
 ## Friends System and Game History on Your Profile
 
 Send, accept, and manage friend requests. Your profile page shows your games, ratings, and stats. Previously unlinked anonymous games can be retroactively claimed to your account.
 
-- [[Feature:-Friends|Friends]] — bilateral friendship management
-- [[Feature:-Game-History|Game History]] — `/my-games` and batch claim endpoints
+- [Friends](/bh679/chess-project/wiki/Feature:-Friends) — bilateral friendship management
+- [Game History](/bh679/chess-project/wiki/Feature:-Game-History) — `/my-games` and batch claim endpoints
 - Games are linked to users at creation time via `optionalAuth`
 
 ## Blogging Agent Migrated to Wiki Publishing
 
 ![Blog wiki page](https://brennan.games/chess/images/blog-wiki.png)
 
-The [[Feature:-Blogging-Agent|Blogging Agent]] moved from publishing markdown files in repos to GitHub wiki pages. Blog posts now live at `Blog:-<Title>.md` in the wiki, with writing guidelines and index templates extracted into separate files. Both the chess blog and the all-projects blog got the upgrade.
+The [Blogging Agent](/bh679/chess-project/wiki/Feature:-Blogging-Agent) moved from publishing markdown files in repos to GitHub wiki pages. Blog posts now live at `Blog:-<Title>.md` in the wiki, with writing guidelines and index templates extracted into separate files. Both the chess blog and the all-projects blog got the upgrade.
 
 - Wiki-based publishing with title-based page naming
 - Claude Code v2.1.18 pinning to avoid AJV SDK crashes

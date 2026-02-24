@@ -14,16 +14,16 @@ The Chess project went from first commit to a fully playable chess app in three 
 
 The core board shipped with full move validation, drag-and-drop, click-to-move, and touch support. Check, checkmate, and stalemate detection. Pawn promotion with a modal dialog. The board renders responsively across desktop and mobile.
 
-- [[Feature:-Chess-Board|Chess Board]] — interactive board with all input methods
-- [[Feature:-Game-Rules-Engine|Game Rules Engine]] — complete move validation
-- [[Feature:-Piece-Promotion|Piece Promotion]] — modal promotion dialog
-- [[Feature:-Chess960|Chess960]] — Fischer Random Chess with randomized back rank
+- [Chess Board](/bh679/chess-project/wiki/Feature:-Chess-Board) — interactive board with all input methods
+- [Game Rules Engine](/bh679/chess-project/wiki/Feature:-Game-Rules-Engine) — complete move validation
+- [Piece Promotion](/bh679/chess-project/wiki/Feature:-Piece-Promotion) — modal promotion dialog
+- [Chess960](/bh679/chess-project/wiki/Feature:-Chess960) — Fischer Random Chess with randomized back rank
 
 ## Stockfish AI With Configurable ELO and Time-Aware Decisions
 
 AI opponents via Stockfish WASM engine with configurable ELO per side. Time-aware move decisions adjust depth based on remaining clock time. Bullet game timeouts fixed with dynamic AI delay and auto-disable animations.
 
-- [[Feature:-AI-Opponents|AI Opponents]] — Stockfish WASM with ELO configuration
+- [AI Opponents](/bh679/chess-project/wiki/Feature:-AI-Opponents) — Stockfish WASM with ELO configuration
 - Capture animations with sprite effects
 - Combat animations toggle for performance
 
@@ -33,9 +33,9 @@ AI opponents via Stockfish WASM engine with configurable ELO per side. Time-awar
 
 Preset and custom time controls with increment support. Game history browser with My Games / Public tabs. The database migrated from client-side to server-side SQLite REST API with local-first persistence and background server sync.
 
-- [[Feature:-Time-Controls|Time Controls]] — presets and custom with increment
-- [[Feature:-Game-Browser|Game Browser]] — browse and filter game history
-- [[Feature:-Local-Storage|Local Storage]] — local-first with server sync
+- [Time Controls](/bh679/chess-project/wiki/Feature:-Time-Controls) — presets and custom with increment
+- [Game Browser](/bh679/chess-project/wiki/Feature:-Game-Browser) — browse and filter game history
+- [Local Storage](/bh679/chess-project/wiki/Feature:-Local-Storage) — local-first with server sync
 - Favicon added (white queen SVG)
 
 ## Coming Up: Analysis Tools and Multiplayer
