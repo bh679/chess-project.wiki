@@ -4,6 +4,10 @@
 
 Weekly updates on the [Chess project](https://brennan.games/chess/), auto-generated every Monday by the blogging agent.
 
+## [Documentation and Infrastructure Week](/bh679/chess-project/wiki/Blog:-Documentation-and-Infrastructure-Week)
+2026-03-02 — Chess
+READMEs across both repos now link to feature docs, and the blogging system got link format refinements to fix wiki URL rendering.
+
 ## [User Accounts Are Live](/bh679/chess-project/wiki/Blog:-User-Accounts-Are-Live)
 2026-02-23 — Chess
 The project shipped its most-requested feature: user accounts with JWT auth, Glicko-2 ratings, a friends system, and game history across both repos.
