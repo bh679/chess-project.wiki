@@ -30,9 +30,29 @@ deploy-run.sh (bash, runs as bitnami user via sudo)
 | **Deploy Runner** | `/home/bitnami/server/deploy-run.sh` | On server only | Bash script, invoked by deploy.php via sudo |
 | **Deploy Token** | `/home/bitnami/server/.deploy-token` | Not in any repo | Shared secret for authentication |
 
-## Triggering a Deploy
+## Automatic Deployment (GitHub Actions)
 
-### Via curl (standard method)
+Both repos have a `deploy.yml` workflow that **automatically deploys to production on every push to `main`**:
+
+| Repo | Workflow | Target | What it does |
+|------|----------|--------|--------------|
+| **chess-client** | `.github/workflows/deploy.yml` | `client` | Pulls latest client code |
+| **chess-api** | `.github/workflows/deploy.yml` | `server` | Pulls server + npm install + pm2 restart + pulls client |
+
+The workflows use a `DEPLOY_TOKEN` GitHub secret (set on both repos) to authenticate with the deploy endpoint.
+
+**This means:** merging a PR to `main` automatically deploys to production. No manual curl needed.
+
+### Checking workflow status
+```bash
+# Client deploys
+gh run list --repo bh679/chess-client --workflow deploy.yml --limit 5
+
+# API deploys
+gh run list --repo bh679/chess-api --workflow deploy.yml --limit 5
+```
+
+## Manual Deploy (via curl)
 
 ```bash
 # Client only
@@ -86,7 +106,7 @@ This updates the server, restarts pm2, and then pulls the client automatically.
 
 ### `target=server` (or `target=both`)
 1. `git pull origin main` in the API directory
-2. If `package.json` changed: run `npm install`
+2. Run `npm install` (always, to ensure all modules are present)
 3. Restart via `pm2 restart chess-api`
 4. Then deploy client (same as `target=client`, but skips compat check since server was just updated)
 
@@ -110,14 +130,13 @@ pm2 show chess-api
 
 ## Post-Merge Deploy Workflow
 
-After merging a PR to `main` in either repo, the agent should:
+Deploys happen **automatically** via GitHub Actions when code is pushed to `main`. The agent should:
 
-1. **Read the deploy token:** `cat /home/bitnami/server/.deploy-token`
-2. **Trigger deploy:**
-   - Client-only changes: `target=client`
-   - Server changes (or both): `target=server`
-3. **Verify response:** Check for `"status": "ok"`
-4. **Report result** to the user
+1. **Verify the workflow ran:** `gh run list --repo bh679/<repo> --workflow deploy.yml --limit 1`
+2. **Check for success** — if the run failed, investigate the logs
+3. **Report result** to the user
+
+For manual fallback (if Actions are unavailable), use the curl commands above.
 
 ## Troubleshooting
 
